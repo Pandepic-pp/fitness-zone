@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Fitness Zone Gym – Gurugram's premium fitness destination in Sector 40. Weight training, personal training, CrossFit, HIIT, and nutrition consulting. Rated 4.8★." />
+  <title>Fitness Zone Gym | Gurugram's Premier Fitness Destination</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ░░ LOADER ░░ -->
+  <div id="loader" class="loader">
+    <div class="loader__inner">
+      <div class="loader__logo">FZ</div>
+      <div class="loader__bar"><div class="loader__fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ░░ NAV ░░ -->
+  <header class="nav" id="nav">
+    <div class="nav__container">
+      <a href="#hero" class="nav__logo">
+        <span class="nav__logo-mark">FZ</span>
+        <span class="nav__logo-text">FITNESS ZONE</span>
+      </a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#services" class="nav__link">Services</a>
+        <a href="#gallery"  class="nav__link">Gallery</a>
+        <a href="#trainers" class="nav__link">Trainers</a>
+        <a href="#plans"    class="nav__link">Plans</a>
+        <a href="#contact"  class="nav__link">Contact</a>
+        <a href="tel:+919811912333" class="btn btn--primary btn--sm">Join Now</a>
+      </nav>
+      <button class="nav__burger" id="navBurger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ░░ HERO ░░ -->
+    <section class="hero" id="hero">
+      <div class="hero__bg">
+        <div class="hero__orb hero__orb--1"></div>
+        <div class="hero__orb hero__orb--2"></div>
+        <div class="hero__orb hero__orb--3"></div>
+        <div class="hero__grid"></div>
+      </div>
+      <!-- Visual gym scene -->
+      <div class="hero__scene">
+        <div class="hero__scene-plate hero__scene-plate--left"></div>
+        <div class="hero__scene-plate hero__scene-plate--right"></div>
+        <div class="hero__scene-bar"></div>
+        <div class="hero__scene-glow"></div>
+      </div>
+      <div class="hero__content">
+        <div class="hero__badge reveal-up">
+          <span class="hero__stars">★★★★★</span>
+          <span>4.8 Rating</span>
+          <span class="hero__divider">·</span>
+          <span>136+ Happy Members</span>
+        </div>
+        <h1 class="hero__headline reveal-up" style="--delay:.1s">
+          <span class="hero__line">TRANSFORM</span>
+          <span class="hero__line hero__line--accent">YOUR BODY.</span>
+          <span class="hero__line">ELEVATE YOUR</span>
+          <span class="hero__line hero__line--outline">LIFESTYLE.</span>
+        </h1>
+        <p class="hero__sub reveal-up" style="--delay:.2s">
+          Gurugram's premier fitness destination — Sector 40, Mohyal Colony.<br>
+          Open daily 6 AM – 10 PM.
+        </p>
+        <div class="hero__ctas reveal-up" style="--delay:.3s">
+          <a href="#plans" class="btn btn--gradient btn--lg">
+            <span>Start Your Journey</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="tel:+919811912333" class="btn btn--outline btn--lg">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            <span>Book Free Trial</span>
+          </a>
+        </div>
+        <div class="hero__stats reveal-up" style="--delay:.4s">
+          <div class="hero__stat">
+            <span class="hero__stat-num" data-target="136">0</span><span class="hero__stat-suffix">+</span>
+            <span class="hero__stat-label">Google Reviews</span>
+          </div>
+          <div class="hero__stat-divider"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-num" data-target="4" data-decimal=".8">0</span><span class="hero__stat-suffix">★</span>
+            <span class="hero__stat-label">Avg. Rating</span>
+          </div>
+          <div class="hero__stat-divider"></div>
+          <div class="hero__stat">
+            <span class="hero__stat-num" data-target="1000">0</span><span class="hero__stat-suffix">+</span>
+            <span class="hero__stat-label">Sessions Monthly</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__scroll-hint">
+        <span>Scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ░░ WHY CHOOSE US ░░ -->
+    <section class="why" id="why">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">Why Choose Us</span>
+          <h2 class="section-title">THE DIFFERENCE IS<br><span class="grad-text">UNDENIABLE</span></h2>
+        </div>
+        <div class="why__grid">
+          <div class="why__card reveal-up" style="--delay:.05s">
+            <div class="why__icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="8" y="20" width="32" height="8" rx="2"/><rect x="2" y="18" width="8" height="12" rx="2"/><rect x="38" y="18" width="8" height="12" rx="2"/><rect x="14" y="23" width="20" height="2" rx="1"/></svg>
+            </div>
+            <h3>Premium Equipment</h3>
+            <p>State-of-the-art machines and free weights for every training style and goal.</p>
+          </div>
+          <div class="why__card reveal-up" style="--delay:.10s">
+            <div class="why__icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="24" cy="12" r="7"/><path d="M12 38c0-6.627 5.373-12 12-12s12 5.373 12 12"/><path d="M6 32l6 6M42 32l-6 6"/></svg>
+            </div>
+            <h3>Expert Trainers</h3>
+            <p>Certified professionals who craft personalised plans tailored to your physique and goals.</p>
+          </div>
+          <div class="why__card reveal-up" style="--delay:.15s">
+            <div class="why__icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M24 6l4 10h10l-8 6 3 10-9-6-9 6 3-10-8-6h10z"/><circle cx="24" cy="30" r="8"/><path d="M20 30l3 3 5-5"/></svg>
+            </div>
+            <h3>Nutrition Guidance</h3>
+            <p>In-house nutritionist support to align your diet with your training for maximum results.</p>
+          </div>
+          <div class="why__card reveal-up" style="--delay:.20s">
+            <div class="why__icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="18" cy="24" r="8"/><circle cx="30" cy="24" r="8"/><path d="M6 36c0-5 3-8 6-9M36 27c3 1 6 4 6 9"/></svg>
+            </div>
+            <h3>CrossFit Programs</h3>
+            <p>High-intensity functional training with expert coaching and a community that pushes you.</p>
+          </div>
+          <div class="why__card reveal-up" style="--delay:.25s">
+            <div class="why__icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6" y="6" width="36" height="36" rx="4"/><path d="M6 18h36M18 6v12M30 6v12"/></svg>
+            </div>
+            <h3>Spacious Facility</h3>
+            <p>Ample space to train without congestion — no waiting, no crowding, just focused sessions.</p>
+          </div>
+          <div class="why__card reveal-up" style="--delay:.30s">
+            <div class="why__icon">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M24 6C14 6 8 14 8 22c0 10 16 22 16 22s16-12 16-22c0-8-6-16-16-16z"/><circle cx="24" cy="22" r="5"/></svg>
+            </div>
+            <h3>Positive Community</h3>
+            <p>A welcoming, motivating family where every member cheers each other toward new PRs.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ SERVICES ░░ -->
+    <section class="services" id="services">
+      <div class="services__bg">
+        <div class="services__orb"></div>
+      </div>
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">What We Offer</span>
+          <h2 class="section-title">WORLD-CLASS<br><span class="grad-text">SERVICES</span></h2>
+          <p class="section-desc">Every program, every session is designed to push your limits and deliver real results.</p>
+        </div>
+        <div class="services__grid">
+          <div class="service-card reveal-up" style="--delay:.05s">
+            <div class="service-card__img service-card__img--weights">
+              <div class="service-card__overlay"></div>
+              <div class="service-card__icon">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><rect x="8" y="20" width="32" height="8" rx="2"/><rect x="2" y="17" width="8" height="14" rx="2"/><rect x="38" y="17" width="8" height="14" rx="2"/></svg>
+              </div>
+            </div>
+            <div class="service-card__body">
+              <h3>Weight Training</h3>
+              <p>Build strength, muscle, and power with structured programs and premium free weights.</p>
+              <span class="service-card__tag">Strength</span>
+            </div>
+          </div>
+          <div class="service-card reveal-up" style="--delay:.10s">
+            <div class="service-card__img service-card__img--personal">
+              <div class="service-card__overlay"></div>
+              <div class="service-card__icon">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><circle cx="24" cy="11" r="6"/><path d="M14 42v-8a10 10 0 0120 0v8"/><path d="M19 34l2 5 3-8 3 8 2-5"/></svg>
+              </div>
+            </div>
+            <div class="service-card__body">
+              <h3>Personal Training</h3>
+              <p>One-on-one expert coaching tailored to your goals, schedule, and fitness level.</p>
+              <span class="service-card__tag">1-on-1</span>
+            </div>
+          </div>
+          <div class="service-card reveal-up" style="--delay:.15s">
+            <div class="service-card__img service-card__img--hiit">
+              <div class="service-card__overlay"></div>
+              <div class="service-card__icon">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 36l5-10 4 6 3-12 4 8 3-4 5-6"/><circle cx="24" cy="12" r="4"/></svg>
+              </div>
+            </div>
+            <div class="service-card__body">
+              <h3>HIIT Training</h3>
+              <p>Maximum calorie burn in minimum time. Heart-pumping intervals for lean results.</p>
+              <span class="service-card__tag">Fat Burn</span>
+            </div>
+          </div>
+          <div class="service-card reveal-up" style="--delay:.20s">
+            <div class="service-card__img service-card__img--crossfit">
+              <div class="service-card__overlay"></div>
+              <div class="service-card__icon">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><circle cx="16" cy="24" r="8"/><circle cx="32" cy="24" r="8"/><line x1="8" y1="8" x2="8" y2="40"/><line x1="40" y1="8" x2="40" y2="40"/></svg>
+              </div>
+            </div>
+            <div class="service-card__body">
+              <h3>CrossFit</h3>
+              <p>Functional movements at high intensity. Build athleticism, endurance, and grit.</p>
+              <span class="service-card__tag">WOD</span>
+            </div>
+          </div>
+          <div class="service-card reveal-up" style="--delay:.25s">
+            <div class="service-card__img service-card__img--aerobics">
+              <div class="service-card__overlay"></div>
+              <div class="service-card__icon">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><path d="M24 6c-9.9 0-18 8.1-18 18s8.1 18 18 18 18-8.1 18-18S33.9 6 24 6z"/><path d="M24 16v8l5 5"/></svg>
+              </div>
+            </div>
+            <div class="service-card__body">
+              <h3>Aerobics</h3>
+              <p>Energetic group sessions with great music. Dance your way to cardiovascular health.</p>
+              <span class="service-card__tag">Cardio</span>
+            </div>
+          </div>
+          <div class="service-card reveal-up" style="--delay:.30s">
+            <div class="service-card__img service-card__img--nutrition">
+              <div class="service-card__overlay"></div>
+              <div class="service-card__icon">
+                <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2"><path d="M24 6C14 6 8 14 8 22c0 10 10 18 16 20 6-2 16-10 16-20 0-8-6-16-16-16z"/><path d="M17 22c0-4 3-8 7-8"/><path d="M24 30v-8"/></svg>
+              </div>
+            </div>
+            <div class="service-card__body">
+              <h3>Nutrition Consulting</h3>
+              <p>Science-backed diet plans synced with your training to accelerate transformation.</p>
+              <span class="service-card__tag">Diet</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ GALLERY ░░ -->
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">Inside Fitness Zone</span>
+          <h2 class="section-title">THE GYM<br><span class="grad-text">EXPERIENCE</span></h2>
+        </div>
+        <div class="gallery__grid">
+          <div class="gallery__item gallery__item--tall reveal-up" style="--delay:.05s">
+            <div class="gallery__inner gallery__inner--1">
+              <div class="gallery__label">Equipment Area</div>
+            </div>
+          </div>
+          <div class="gallery__item reveal-up" style="--delay:.10s">
+            <div class="gallery__inner gallery__inner--2">
+              <div class="gallery__label">Strength Zone</div>
+            </div>
+          </div>
+          <div class="gallery__item reveal-up" style="--delay:.15s">
+            <div class="gallery__inner gallery__inner--3">
+              <div class="gallery__label">Cardio Area</div>
+            </div>
+          </div>
+          <div class="gallery__item gallery__item--wide reveal-up" style="--delay:.20s">
+            <div class="gallery__inner gallery__inner--4">
+              <div class="gallery__label">Group Training</div>
+            </div>
+          </div>
+          <div class="gallery__item reveal-up" style="--delay:.25s">
+            <div class="gallery__inner gallery__inner--5">
+              <div class="gallery__label">Personal Coaching</div>
+            </div>
+          </div>
+          <div class="gallery__item reveal-up" style="--delay:.30s">
+            <div class="gallery__inner gallery__inner--6">
+              <div class="gallery__label">Reception</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ STATS ░░ -->
+    <section class="stats" id="stats">
+      <div class="stats__bg">
+        <div class="stats__orb stats__orb--1"></div>
+        <div class="stats__orb stats__orb--2"></div>
+      </div>
+      <div class="container">
+        <div class="stats__grid">
+          <div class="stats__item reveal-up" style="--delay:.05s">
+            <div class="stats__num"><span class="counter" data-target="136">0</span><span>+</span></div>
+            <div class="stats__label">Google Reviews</div>
+            <div class="stats__sub">Verified ratings</div>
+          </div>
+          <div class="stats__item reveal-up" style="--delay:.10s">
+            <div class="stats__num"><span class="counter" data-target="4" data-decimal=".8">0</span><span>★</span></div>
+            <div class="stats__label">Average Rating</div>
+            <div class="stats__sub">Out of 5.0</div>
+          </div>
+          <div class="stats__item reveal-up" style="--delay:.15s">
+            <div class="stats__num"><span class="counter" data-target="1000">0</span><span>+</span></div>
+            <div class="stats__label">Workout Sessions</div>
+            <div class="stats__sub">Every month</div>
+          </div>
+          <div class="stats__item reveal-up" style="--delay:.20s">
+            <div class="stats__num"><span class="counter" data-target="5">0</span><span>+</span></div>
+            <div class="stats__label">Years Serving</div>
+            <div class="stats__sub">Gurugram</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ TESTIMONIALS ░░ -->
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">Member Stories</span>
+          <h2 class="section-title">REAL PEOPLE,<br><span class="grad-text">REAL RESULTS</span></h2>
+        </div>
+        <div class="testimonials__carousel reveal-up">
+          <div class="testimonials__track" id="testimonialsTrack">
+            <div class="testimonial-card">
+              <div class="testimonial-card__stars">★★★★★</div>
+              <blockquote>"Excellent gym with top-notch equipment and a truly motivating atmosphere. Every session feels productive and energising. Best decision I made for my fitness journey."</blockquote>
+              <div class="testimonial-card__author">
+                <div class="testimonial-card__avatar">RK</div>
+                <div>
+                  <div class="testimonial-card__name">Rahul K.</div>
+                  <div class="testimonial-card__role">Member since 2022</div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-card__stars">★★★★★</div>
+              <blockquote>"Good place to workout. The owner is a very nice person and the trainers are always available to guide you. Friendly and professional environment throughout."</blockquote>
+              <div class="testimonial-card__author">
+                <div class="testimonial-card__avatar">PS</div>
+                <div>
+                  <div class="testimonial-card__name">Priya S.</div>
+                  <div class="testimonial-card__role">Member since 2023</div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-card__stars">★★★★★</div>
+              <blockquote>"Ample amount of space to work out with a very good taste in music. Never feel cramped or rushed. The positive vibe keeps me coming back every single day."</blockquote>
+              <div class="testimonial-card__author">
+                <div class="testimonial-card__avatar">AM</div>
+                <div>
+                  <div class="testimonial-card__name">Arjun M.</div>
+                  <div class="testimonial-card__role">Member since 2021</div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-card__stars">★★★★★</div>
+              <blockquote>"The personal trainers here are incredibly knowledgeable. My trainer designed a custom plan that got me visible results within 8 weeks. Highly recommend!"</blockquote>
+              <div class="testimonial-card__author">
+                <div class="testimonial-card__avatar">NT</div>
+                <div>
+                  <div class="testimonial-card__name">Neha T.</div>
+                  <div class="testimonial-card__role">Member since 2023</div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-card__stars">★★★★★</div>
+              <blockquote>"Clean facilities, modern equipment, and a community that feels like family. The CrossFit sessions especially are intense and absolutely worth it."</blockquote>
+              <div class="testimonial-card__author">
+                <div class="testimonial-card__avatar">VG</div>
+                <div>
+                  <div class="testimonial-card__name">Vikram G.</div>
+                  <div class="testimonial-card__role">Member since 2022</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonials__controls">
+            <button class="testimonials__btn" id="testPrev" aria-label="Previous">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <div class="testimonials__dots" id="testimonialsDots"></div>
+            <button class="testimonials__btn" id="testNext" aria-label="Next">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ TRAINERS ░░ -->
+    <section class="trainers" id="trainers">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">Meet the Team</span>
+          <h2 class="section-title">YOUR EXPERT<br><span class="grad-text">COACHES</span></h2>
+          <p class="section-desc">Certified professionals dedicated to transforming your body and mindset.</p>
+        </div>
+        <div class="trainers__grid">
+          <div class="trainer-card reveal-up" style="--delay:.05s">
+            <div class="trainer-card__photo trainer-card__photo--1">
+              <div class="trainer-card__badge">Head Trainer</div>
+            </div>
+            <div class="trainer-card__body">
+              <h3>Rajesh Sharma</h3>
+              <p class="trainer-card__specialty">Strength & Conditioning</p>
+              <div class="trainer-card__tags">
+                <span>8+ Yrs Exp</span>
+                <span>CPT Certified</span>
+                <span>Powerlifting</span>
+              </div>
+            </div>
+          </div>
+          <div class="trainer-card reveal-up" style="--delay:.10s">
+            <div class="trainer-card__photo trainer-card__photo--2">
+              <div class="trainer-card__badge">CrossFit Coach</div>
+            </div>
+            <div class="trainer-card__body">
+              <h3>Ankita Verma</h3>
+              <p class="trainer-card__specialty">CrossFit & HIIT</p>
+              <div class="trainer-card__tags">
+                <span>6+ Yrs Exp</span>
+                <span>CrossFit L2</span>
+                <span>HIIT Expert</span>
+              </div>
+            </div>
+          </div>
+          <div class="trainer-card reveal-up" style="--delay:.15s">
+            <div class="trainer-card__photo trainer-card__photo--3">
+              <div class="trainer-card__badge">Nutrition Expert</div>
+            </div>
+            <div class="trainer-card__body">
+              <h3>Deepak Nair</h3>
+              <p class="trainer-card__specialty">Nutrition & Weight Loss</p>
+              <div class="trainer-card__tags">
+                <span>5+ Yrs Exp</span>
+                <span>Certified Nutritionist</span>
+                <span>Body Comp</span>
+              </div>
+            </div>
+          </div>
+          <div class="trainer-card reveal-up" style="--delay:.20s">
+            <div class="trainer-card__photo trainer-card__photo--4">
+              <div class="trainer-card__badge">Aerobics</div>
+            </div>
+            <div class="trainer-card__body">
+              <h3>Sunita Malik</h3>
+              <p class="trainer-card__specialty">Aerobics & Dance Fitness</p>
+              <div class="trainer-card__tags">
+                <span>7+ Yrs Exp</span>
+                <span>Zumba Certified</span>
+                <span>Cardio</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ MEMBERSHIP PLANS ░░ -->
+    <section class="plans" id="plans">
+      <div class="plans__bg">
+        <div class="plans__orb plans__orb--1"></div>
+        <div class="plans__orb plans__orb--2"></div>
+      </div>
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">Membership</span>
+          <h2 class="section-title">INVEST IN YOUR<br><span class="grad-text">BEST SELF</span></h2>
+          <p class="section-desc">Transparent pricing. No hidden fees. Cancel anytime.</p>
+        </div>
+        <div class="plans__grid">
+          <!-- Starter -->
+          <div class="plan-card reveal-up" style="--delay:.05s">
+            <div class="plan-card__header">
+              <span class="plan-card__tier">Starter</span>
+              <div class="plan-card__price">
+                <span class="plan-card__currency">₹</span>
+                <span class="plan-card__amount">1,499</span>
+                <span class="plan-card__period">/mo</span>
+              </div>
+              <p>Perfect for beginners starting their fitness journey.</p>
+            </div>
+            <ul class="plan-card__features">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Gym Floor Access</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>All Equipment</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Group Aerobics</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Locker Access</li>
+              <li class="plan-card__feature--muted"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Personal Training</li>
+              <li class="plan-card__feature--muted"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Nutrition Consulting</li>
+            </ul>
+            <a href="tel:+919811912333" class="btn btn--outline btn--block">Get Started</a>
+          </div>
+
+          <!-- Pro (Featured) -->
+          <div class="plan-card plan-card--featured reveal-up" style="--delay:.10s">
+            <div class="plan-card__popular">Most Popular</div>
+            <div class="plan-card__header">
+              <span class="plan-card__tier">Pro</span>
+              <div class="plan-card__price">
+                <span class="plan-card__currency">₹</span>
+                <span class="plan-card__amount">2,999</span>
+                <span class="plan-card__period">/mo</span>
+              </div>
+              <p>The complete package for serious fitness enthusiasts.</p>
+            </div>
+            <ul class="plan-card__features">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Everything in Starter</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>8 PT Sessions / Month</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>CrossFit Classes</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>HIIT Sessions</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Diet Consultation</li>
+              <li class="plan-card__feature--muted"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Unlimited PT</li>
+            </ul>
+            <a href="tel:+919811912333" class="btn btn--gradient btn--block">Join Pro</a>
+          </div>
+
+          <!-- Elite -->
+          <div class="plan-card reveal-up" style="--delay:.15s">
+            <div class="plan-card__header">
+              <span class="plan-card__tier">Elite</span>
+              <div class="plan-card__price">
+                <span class="plan-card__currency">₹</span>
+                <span class="plan-card__amount">4,999</span>
+                <span class="plan-card__period">/mo</span>
+              </div>
+              <p>The ultimate transformation experience. Unlimited everything.</p>
+            </div>
+            <ul class="plan-card__features">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Everything in Pro</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Unlimited PT Sessions</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Monthly Body Assessment</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Custom Meal Plan</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Priority Booking</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Dedicated Trainer</li>
+            </ul>
+            <a href="tel:+919811912333" class="btn btn--outline btn--block">Go Elite</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ CTA ░░ -->
+    <section class="cta" id="cta">
+      <div class="cta__bg">
+        <div class="cta__orb cta__orb--1"></div>
+        <div class="cta__orb cta__orb--2"></div>
+        <div class="cta__scene">
+          <div class="cta__bar"></div>
+          <div class="cta__weight cta__weight--l"></div>
+          <div class="cta__weight cta__weight--r"></div>
+          <div class="cta__glow"></div>
+        </div>
+      </div>
+      <div class="container">
+        <div class="cta__content reveal-up">
+          <span class="section-tag">Your Moment Is Now</span>
+          <h2 class="cta__title">READY TO BECOME<br>YOUR <span class="grad-text">STRONGEST</span><br>VERSION?</h2>
+          <p>Take the first step. Walk in, show up, and transform. We'll handle the rest.</p>
+          <div class="cta__actions">
+            <a href="#plans" class="btn btn--gradient btn--xl">
+              <span>Join Today</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="tel:+919811912333" class="btn btn--white btn--xl">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              <span>+91 98119 12333</span>
+            </a>
+          </div>
+          <div class="cta__meta">
+            <span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+              Open Daily 6 AM – 10 PM
+            </span>
+            <span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Sector 40, Mohyal Colony, Gurugram
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="footer" id="contact">
+    <div class="footer__top">
+      <div class="container">
+        <div class="footer__grid">
+          <!-- Brand -->
+          <div class="footer__brand">
+            <div class="footer__logo">
+              <span class="nav__logo-mark">FZ</span>
+              <span>FITNESS ZONE</span>
+            </div>
+            <p>Gurugram's premier fitness destination. Premium equipment, expert trainers, and a community that lifts each other up — literally.</p>
+            <div class="footer__social">
+              <a href="#" aria-label="Instagram" class="footer__social-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </a>
+              <a href="#" aria-label="Facebook" class="footer__social-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+              </a>
+              <a href="#" aria-label="YouTube" class="footer__social-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.97C18.88 4 12 4 12 4s-6.88 0-8.59.45A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.4a2.78 2.78 0 001.95-1.97A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+              </a>
+            </div>
+          </div>
+          <!-- Links -->
+          <div class="footer__col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#services">Our Services</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+              <li><a href="#trainers">Trainers</a></li>
+              <li><a href="#plans">Membership Plans</a></li>
+              <li><a href="#testimonials">Reviews</a></li>
+            </ul>
+          </div>
+          <!-- Services -->
+          <div class="footer__col">
+            <h4>Programs</h4>
+            <ul>
+              <li><a href="#services">Weight Training</a></li>
+              <li><a href="#services">Personal Training</a></li>
+              <li><a href="#services">HIIT Training</a></li>
+              <li><a href="#services">CrossFit</a></li>
+              <li><a href="#services">Aerobics</a></li>
+              <li><a href="#services">Nutrition</a></li>
+            </ul>
+          </div>
+          <!-- Contact -->
+          <div class="footer__col">
+            <h4>Get In Touch</h4>
+            <div class="footer__contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>House No 35A, PG Gunjan, Mohyal Colony Main Rd, Sector 40, Gurugram, HR 122001</span>
+            </div>
+            <div class="footer__contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6A19.79 19.79 0 012.12 4.18 2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              <a href="tel:+919811912333">+91 98119 12333</a>
+            </div>
+            <div class="footer__contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              <span>Mon–Sun: 6:00 AM – 10:00 PM</span>
+            </div>
+            <!-- Map placeholder -->
+            <div class="footer__map">
+              <div class="footer__map-placeholder">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>Sector 40, Gurugram</span>
+                <a href="https://maps.google.com/?q=Fitness+Zone+Gym+Sector+40+Gurugram" target="_blank" rel="noopener" class="btn btn--outline btn--sm">Open in Maps</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; 2024 Fitness Zone Gym, Gurugram. All rights reserved.</p>
+        <p>Designed with ❤️ for fitness enthusiasts in Gurugram.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-top" id="backTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
